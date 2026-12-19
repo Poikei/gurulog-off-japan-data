@@ -1,7 +1,5 @@
 # グルログが使っている Open Food Facts のデータ（日本の市販品）
 
- 公開の場所（例：GitHub の公開リポジトリ）が決まったら、この README と `foods_off_japan.csv`（`supabase/seed/master/foods_off_japan.csv` のコピー）をいっしょに置く。
-
 ## このデータについて
 Contains information from Open Food Facts (https://world.openfoodfacts.org/), which is made available here under the Open Database License (ODbL) 1.0 (https://opendatacommons.org/licenses/odbl/1-0/).
 Individual contents of the database are available under the Database Contents License 1.0 (https://opendatacommons.org/licenses/dbcl/1-0/).
